@@ -9,7 +9,7 @@
 
 **Functional Tests** verify the system from the user's perspective. They are the ultimate judge of whether our application satisfies the needs of our customers.
 
-**Unit Tests** help us "along the way" while implementing customers features. With TDD and its Unit Tests we manage write well factored and maintainable code.
+**Unit Tests** help us "along the way" while implementing customers features. With TDD and Unit Tests we manage to write well factored and maintainable code in a sustainable way.
 
 # The big picture
 
