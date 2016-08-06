@@ -16,7 +16,7 @@ This is a running list, copied and interpreted from our text book.
 
 ## Eliminate Duplication
 
-> So what do we do during the Refactor stage? What justifies moving from an implementation where we "cheat" to one we’re happy with?
+So what do we do during the Refactor stage? What justifies moving from an implementation where we "cheat" to one we’re happy with?
 
 One methodology is **eliminate duplication**: if your test uses a magic constant (like the "1:" in front of our list item), and your application code also uses it, that counts as duplication, so it justifies refactoring. Removing the magic constant from the application code usually means you have to stop cheating.
 
