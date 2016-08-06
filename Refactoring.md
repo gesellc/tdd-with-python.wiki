@@ -28,5 +28,5 @@ I find that leaves things a little too vague, so I usually like to use a second 
 
 > <cite>source: [Percival](http://www.obeythetestinggoat.com/book/chapter_05.html#_passing_python_variables_to_be_rendered_in_the_template)</cite>
 
-## Three Strikes and Refactor - The DRY Principle
+## Three Strikes and Refactor - **When to apply DRY**
 
