@@ -1,3 +1,3 @@
 An Object-Relational Mapper (ORM) is a layer of abstraction for data stored in a database with tables, rows, and columns. It lets us work with databases using familiar object-oriented metaphors which work well with code. Classes map to database tables, attributes map to columns, and an individual instance of the class represents a row of data in the database.
 
-<cite> Percival </cite>
+> <cite>source: [Percival](http://www.obeythetestinggoat.com/book/chapter_05.html#_the_django_orm_and_our_first_model)</cite>
