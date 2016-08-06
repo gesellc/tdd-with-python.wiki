@@ -28,5 +28,8 @@ I find that leaves things a little too vague, so I usually like to use a second 
 
 > <cite>source: [Percival](http://www.obeythetestinggoat.com/book/chapter_05.html#_passing_python_variables_to_be_rendered_in_the_template)</cite>
 
-## Three Strikes and Refactor - **When to apply DRY**
+## Three Strikes and Refactor - The moment to DRY
 
+There’s a principle called **don’t repeat yourself (DRY)**, which we like to apply by following the mantra **three strikes and refactor**. You can copy and paste code once, and it may be premature to try and remove the duplication it causes, but once you get three occurrences, it’s time to remove duplication.
+
+> <cite>source: [Percival](http://www.obeythetestinggoat.com/book/chapter_05.html#_three_strikes_and_refactor)</cite>
