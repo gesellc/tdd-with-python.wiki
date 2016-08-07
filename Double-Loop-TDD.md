@@ -15,6 +15,11 @@
 
 ![](http://www.obeythetestinggoat.com/book/images/twdp_0404.png)
 
+# Unit Unit Testing Practices
+
+* Each Test Should Test One Thing
+
+
 ***
 
 As usual... pictures and most of the content is lifted from Harry (www.obeythetestinggoat.com)
