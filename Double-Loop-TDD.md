@@ -15,9 +15,9 @@
 
 ![](http://www.obeythetestinggoat.com/book/images/twdp_0404.png)
 
-# Unit Unit Testing Practices
+# Unit Testing Practices
 
-* Each Test Should Test One Thing
+* Each test should test one thing
 
 
 ***
