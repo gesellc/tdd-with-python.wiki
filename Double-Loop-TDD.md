@@ -43,4 +43,4 @@ A place to write down things that occur to us as we’re coding, so that we can 
 
 ***
 
-As usual... pictures and most of the content is lifted from Harry (www.obeythetestinggoat.com)
+As usual... pictures and of time of writing practically all content is lifted from Harry (www.obeythetestinggoat.com)
