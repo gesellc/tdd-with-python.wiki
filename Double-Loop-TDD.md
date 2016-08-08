@@ -50,7 +50,7 @@ A place to write down things that occur to us as we’re coding, so that we can 
 
 In the beginning of chapter 6 we look at a dependency between our functional tests. This dependency is caused by using a real database and not cleaning up between tests: One way to tackle this would be to **roll our own solution**, and add some code to functional_tests.py which would do the cleaning up. The **setUp and tearDown methods** are perfect for this sort of thing.
 
-Since Django 1.4 though, there’s a new class called **LiveServerTestCase** which can do this work for you. It will automatically create a test database (just like in a unit test run), and start up a development server for the functional tests to run against. Although as a tool it has some limitations 
+Since Django 1.4 though, there’s a new class called **LiveServerTestCase** which can do this work for you. It will automatically create a test database (just like in a unit test run), and start up a development server for the functional tests to run against. As a tool it has some limitations which we’ll need to work around.
 
 ***
 
