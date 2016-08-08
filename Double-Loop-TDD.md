@@ -48,8 +48,6 @@ A place to write down things that occur to us as we’re coding, so that we can 
 
 ## Ensuring Test Isolation
 
-http://www.obeythetestinggoat.com/book/chapter_06.html#_ensuring_test_isolation_in_functional_tests
-
 ***
 
 As usual... pictures and of time of writing practically all content is lifted from Harry (www.obeythetestinggoat.com)
