@@ -41,6 +41,15 @@ A rule of thumb for when to remove duplication from code. When two pieces of cod
 ## The scratchpad to-do list
 A place to write down things that occur to us as we’re coding, so that we can finish up what we’re doing and come back to them later.
 
+# A Classic Testing Problem...
+
+> <cite>-- [Harry](http://www.obeythetestinggoat.com/book/chapter_06.html#_ensuring_test_isolation_in_functional_tests)</cite>
+
+
+## Ensuring Test Isolation
+
+http://www.obeythetestinggoat.com/book/chapter_06.html#_ensuring_test_isolation_in_functional_tests
+
 ***
 
 As usual... pictures and of time of writing practically all content is lifted from Harry (www.obeythetestinggoat.com)
