@@ -22,6 +22,8 @@
 
 * Each test should test one thing
 
+* Small Design When Necessary instead of Big Design Up Front [^^](http://www.obeythetestinggoat.com/book/chapter_06.html#_small_design_when_necessary)
+
 # Useful TDD Concepts
 
 > <cite>-- [Harry](http://www.obeythetestinggoat.com/book/chapter_05.html#_creating_our_production_database_with_migrate)</cite>
