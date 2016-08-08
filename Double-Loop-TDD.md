@@ -1,9 +1,12 @@
-# The TDD process as describe by [Harry](http://www.obeythetestinggoat.com/book/chapter_04.html#_recap_the_tdd_process)
+# The TDD process
 
 * Functional tests
 * Unit tests
 * The unit-test/code cycle
 * Refactoring
+
+> <cite>-- [Harry Percival](http://www.obeythetestinggoat.com/book/chapter_04.html#_recap_the_tdd_process)</cite>
+
 
 # Functional Tests vs. Unit Tests
 
