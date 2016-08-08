@@ -22,7 +22,7 @@
 
 * Each test should test one thing
 
-* Small Design When Necessary instead of Big Design Up Front [^^](http://www.obeythetestinggoat.com/book/chapter_06.html#_small_design_when_necessary)
+* Small Design When Necessary [^^](http://www.obeythetestinggoat.com/book/chapter_06.html#_small_design_when_necessary)
 
 # Useful TDD Concepts
 
