@@ -2,3 +2,8 @@
 
 https://en.wikipedia.org/wiki/Post/Redirect/Get
 
+# Coding Conventions
+
+The convention I’m using is that URLs without a trailing slash are "action" URLs which modify the database.
+
+http://www.obeythetestinggoat.com/book/chapter_06.html#_another_url_and_view_for_adding_list_items
