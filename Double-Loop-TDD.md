@@ -16,7 +16,7 @@
 
 # The big picture
 
-![](http://www.obeythetestinggoat.com/book/images/twdp_0404.png)
+![](http://www.obeythetestinggoat.com/book/images/twdp_0601.png)
 
 # Unit Testing Principles
 
@@ -24,9 +24,11 @@
 
 * Small Design When Necessary [^^](http://www.obeythetestinggoat.com/book/chapter_06.html#_small_design_when_necessary)
 
-# Useful TDD Concepts
+# Useful TDD Concepts and Rules Of Thumb
 
-> <cite>-- [Harry](http://www.obeythetestinggoat.com/book/chapter_05.html#_creating_our_production_database_with_migrate)</cite>
+> <cite>-- [Harry Percival](http://www.obeythetestinggoat.com/book/chapter_05.html#_creating_our_production_database_with_migrate)</cite>
+
+> <cite>-- [Harry Percival](http://www.obeythetestinggoat.com/book/chapter_06.html#_a_final_refactor_using_url_includes)</cite>
 
 ## Regression
 When new code breaks some aspect of the application which used to work.
@@ -45,6 +47,17 @@ A rule of thumb for when to remove duplication from code. When two pieces of cod
 
 ## The scratchpad to-do list
 A place to write down things that occur to us as we’re coding, so that we can finish up what we’re doing and come back to them later.
+
+## Test Isolation and Global State
+Different tests shouldn’t affect one another. This means we need to reset any permanent state at the end of each test. Django’s test runner helps us do this by creating a test database, which it wipes clean in between each test. (See also [isolation-chapter](http://www.obeythetestinggoat.com/book/chapter_19.html).)
+
+## Working State to Working State (aka The Testing Goat vs. Refactoring Cat)
+Our natural urge is often to dive in and fix everything at once…​but if we’re not careful, we’ll end up like Refactoring Cat, in a situation with loads of changes to our code and nothing working. The Testing Goat encourages us to take one step at a time, and go from working state to working state.
+
+## YAGNI
+You ain’t gonna need it! Avoid the temptation to write code that you think might be useful, just because it suggests itself at the time. Chances are, you won’t use it, or you won’t have anticipated your future requirements correctly. See [outside-in-chapter](http://www.obeythetestinggoat.com/book/chapter_18.html) for one methodology that helps us avoid this trap.
+
+
 
 # A Classic Testing Problem...
 
