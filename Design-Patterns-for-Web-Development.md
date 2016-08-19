@@ -9,3 +9,5 @@
 # Site Operation
 
 * [always run your web apps as a nonroot user](http://www.obeythetestinggoat.com/book/chapter_08.html#_deploying_our_code_manually)
+
+* [Each site (staging, live, or any other website) has its own folder. Within that we have a separate folder for the source code, the database, and the static files](http://www.obeythetestinggoat.com/book/chapter_08.html#_deploying_our_code_manually)
