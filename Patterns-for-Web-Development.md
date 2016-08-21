@@ -13,3 +13,5 @@
 * [Each site (staging, live, or any other website) has its own folder. Within that we have a separate folder for the source code, the database, and the static files](http://www.obeythetestinggoat.com/book/chapter_08.html#_deploying_our_code_manually)
 
 * [That’s the Debian/Ubuntu preferred way of saving Nginx configurations—​the real config file in sites-available, and a symlink in sites-enabled; the idea is that it makes it easier to switch sites on or off.](http://www.obeythetestinggoat.com/book/chapter_08.html#_deploying_our_code_manually)
+
+* [Test-Drive Server Configuration and Deployment](http://www.obeythetestinggoat.com/book/chapter_08.html#_automating)
