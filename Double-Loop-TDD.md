@@ -73,3 +73,16 @@ Since Django 1.4 though, there’s a new class called **LiveServerTestCase** whi
 ***
 
 As usual... pictures and of time of writing practically all content is lifted from Harry (www.obeythetestinggoat.com)
+
+# Tips on Organising Tests
+
+## Use a tests folder
+Just as you use multiple files to hold your application code, you should split your tests out into multiple files.
+
+Use a folder called tests, with a \_\_init\_\_.py.
+
+For functional tests, group them into tests for a particular feature or user story.
+
+For unit tests, you want a separate test file for each tested source code file. For Django, that’s typically test_models.py, test_views.py, and test_forms.py.
+
+Have at least a placeholder test for every function and class.
