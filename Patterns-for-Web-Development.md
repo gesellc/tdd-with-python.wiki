@@ -19,3 +19,10 @@
 * [That’s the Debian/Ubuntu preferred way of saving Nginx configurations—​the real config file in sites-available, and a symlink in sites-enabled; the idea is that it makes it easier to switch sites on or off.](http://www.obeythetestinggoat.com/book/chapter_08.html#_deploying_our_code_manually)
 
 * [Test-Drive Server Configuration and Deployment](http://www.obeythetestinggoat.com/book/chapter_08.html#_automating)
+
+
+# Django
+
+## Complex Views
+
+[In Django, a complex view is a code smell. Could some of that logic be pushed out to a form? Or to some custom methods on the model class? Or maybe even to a non-Django module that represents your business logic?](http://www.obeythetestinggoat.com/book/chapter_11.html#_moving_validation_logic_into_a_form)
