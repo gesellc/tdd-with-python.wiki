@@ -86,3 +86,12 @@ For functional tests, group them into tests for a particular feature or user sto
 For unit tests, you want a separate test file for each tested source code file. For Django, that’s typically test_models.py, test_views.py, and test_forms.py.
 
 Have at least a placeholder test for every function and class.
+
+# Development-Driven Tests: Using Unit Tests for Exploratory Coding
+([->](http://www.obeythetestinggoat.com/book/chapter_11.html#_moving_validation_logic_into_a_form))
+
+Does this feel a bit like development-driven tests? That’s OK, now and again.
+
+When you’re exploring a new API, you’re absolutely allowed to mess about with it for a while before you get back to rigorous TDD. You might use the interactive console, or write some exploratory code (but you have to promise the Testing Goat that you’ll throw it away and rewrite it properly later).
+
+Here we’re actually using a unit test as a way of experimenting with the forms API. It’s actually a pretty good way of learning how it works.
