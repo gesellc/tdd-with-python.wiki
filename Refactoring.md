@@ -33,3 +33,21 @@ I find that leaves things a little too vague, so I usually like to use a second 
 There’s a principle called **don’t repeat yourself (DRY)**, which we like to apply by following the mantra **three strikes and refactor**. You can copy and paste code once, and it may be premature to try and remove the duplication it causes, but once you get three occurrences, it’s time to remove duplication.
 
 > <cite>source: [Percival](http://www.obeythetestinggoat.com/book/chapter_05.html#_three_strikes_and_refactor)</cite>
+
+
+# Tips on Refactoring
+
+## Don’t forget the "Refactor" in "Red, Green, Refactor"
+The whole point of having tests is to allow you to refactor your code! Use them, and make your code as clean as you can.
+
+## Don’t refactor against failing tests
+
+In general!
+
+But the FT you’re currently working on doesn’t count.
+
+You can occasionally put a skip on a test which is testing something you haven’t written yet.
+
+More commonly, make a note of the refactor you want to do, finish what you’re working on, and do the refactor a little later, when you’re back to a working state.
+
+Don’t forget to remove any skips before you commit your code! You should always review your diffs line by line to catch things like this.
