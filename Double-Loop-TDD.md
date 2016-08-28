@@ -57,7 +57,8 @@ Our natural urge is often to dive in and fix everything at once…​but if we�
 ## YAGNI
 You ain’t gonna need it! Avoid the temptation to write code that you think might be useful, just because it suggests itself at the time. Chances are, you won’t use it, or you won’t have anticipated your future requirements correctly. See [outside-in-chapter](http://www.obeythetestinggoat.com/book/chapter_18.html) for one methodology that helps us avoid this trap.
 
-
+## Each test should test one thing [*](http://www.obeythetestinggoat.com/book/chapter_11.html#_using_the_form_s_own_save_method)
+The heuristic is to be suspicious if there’s more than one assertion in a test. Sometimes two assertions are closely related, so they belong together. But often your first draft of a test ends up testing multiple behaviours, and it’s worth rewriting it as several tests. Helper functions can keep them from getting too bloated.
 
 # A Classic Testing Problem...
 
