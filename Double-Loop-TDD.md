@@ -7,6 +7,18 @@
 
 > <cite>-- [Harry Percival](http://www.obeythetestinggoat.com/book/chapter_04.html#_recap_the_tdd_process)</cite>
 
+# The TDD process with multiple languages
+
+You may be wondering how these JavaScript tests fit in with our "double loop" TDD cycle. The answer is that they play exactly the same role as our Python unit tests.
+
+* Write an FT and see it fail.
+* Figure out what kind of code you need next: Python or JavaScript?
+* Write a unit test in either language, and see it fail.
+* Write some code in either language, and make the test pass.
+* Rinse and repeat.
+
+[->](https://www.obeythetestinggoat.com/book/chapter_javascript.html#_javascript_testing_in_the_tdd_cycle)
+
 
 # Functional Tests vs. Unit Tests
 
